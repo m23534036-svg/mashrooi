@@ -1,4 +1,4 @@
-
+// تحديث ملف التطبيق
 package com.mashrooi.app
 
 import android.app.Activity
