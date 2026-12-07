@@ -1,11 +1,24 @@
-<?xml version="1.0" encoding="utf-8"?>
-<resources>
-    <style name="AppTheme" parent="@android:style/Theme.Material.Light.NoActionBar">
-        <item name="android:fontFamily">sans</item>
-        <item name="android:colorAccent">#315B96</item>
-        <item name="android:statusBarColor">#142037</item>
-        <item name="android:navigationBarColor">#142037</item>
-        <item name="android:windowLightStatusBar">false</item>
-        <item name="android:windowBackground">#F5F7FB</item>
-    </style>
-</resources>
+package com.mashrooi.app
+
+import android.app.Activity
+import android.os.Bundle
+import android.graphics.Color
+import android.view.Gravity
+import android.widget.TextView
+
+class MainActivity : Activity() {
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        super.onCreate(savedInstanceState)
+
+        val screen = TextView(this).apply {
+            text = "مرحباً بك في تطبيق مشروعي"
+            textSize = 24f
+            setTextColor(Color.BLACK)
+            gravity = Gravity.CENTER
+            setBackgroundColor(Color.WHITE)
+        }
+
+        setContentView(screen)
+    }
+}
